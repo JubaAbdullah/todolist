@@ -41,7 +41,7 @@ export default function TodoList() {
   useEffect(() => {
     const storageTodos = JSON.parse(localStorage.getItem("todos")) ?? [];
     setTodos(storageTodos);
-  }, []);
+  }, [setTodos]);
   function handelAddClick() {
     const newTodo = {
       id: uuidv4(),
